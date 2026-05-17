@@ -264,7 +264,7 @@ export default function App() {
           </div>
           <div className="space-y-1">
             <p className="text-xs font-bold uppercase tracking-tighter opacity-90">
-              Prepared by Kalandi Charan Sahoo, OA, DO, Dhenkanal Postal Division
+              Prepared by Kalandi Charan Sahoo, Postal Assistant, Dhenkanal RS SO
             </p>
             <p className="text-[10px] opacity-60">
               &copy; {new Date().getFullYear()} India Post. All rights reserved. Secure Cloud Storage Powered by Firebase.
